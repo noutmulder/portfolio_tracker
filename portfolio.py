@@ -56,3 +56,4 @@ fig_bar = px.bar(
 )
 fig_bar.update_traces(texttemplate="€ %{text:.2f}", textposition="outside")
 st.plotly_chart(fig_bar, use_container_width=True)
+g
